@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">proyecto2-android</string>
+    <string name="welcome">¡Hola a todos!</string>
 </resources>
